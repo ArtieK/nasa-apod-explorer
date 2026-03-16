@@ -1,0 +1,9 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# shinyapps.io deployment config (contains account credentials)
+rsconnect/
